@@ -1,0 +1,9 @@
+{
+  "image_size": 32,
+  "num_channels": 32,
+  "num_res_blocks": 1,
+  "channel_mult": "1,2",
+  "attention_resolutions": "8",
+  "num_heads": 1,
+  "num_head_channels": 32
+}

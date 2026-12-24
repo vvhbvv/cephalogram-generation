@@ -1,0 +1,5 @@
+torch>=2.6,<3
+numpy>=2.0,<3
+Pillow>=10
+tqdm>=4.65,<5
+torch-ema==0.3
